@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Malko Le Parfum</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <h1>MALKO LE PARFUM</h1>
+    <nav>
+      <a href="#">Quem Somos</a>
+      <a href="#">Login</a>
+      <a href="#">Meus Pedidos</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="descricao">
+        <h2>Blue Scent</h2>
+        <p>
+         Blue Scent é uma essência inspirada na leveza das manhãs à beira-mar e na sofisticação de quem valoriza o equilíbrio entre energia e serenidade. Sua fragrância combina notas cítricas e aquáticas, que se unem a um fundo amadeirado e levemente almiscarado, criando um aroma refrescante e envolvente.
+
+        </p>
+        <p>R$ 189,90 - 100ml</p>
+        <button onclick="abrirInformacoes(this)">Mais Informações</button>
+      </div>
+      <div class="imagem-perfume">
+        <img src="Imagem 1.jpg" alt="Perfume Malko Le Parfum">
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="descricao">
+        <h2>Eloire Flex Box </h2>
+        <p>
+          Eloire é uma essência que traduz a delicadeza e o encanto de quem deixa sua marca de forma sutil, mas inesquecível. Sua fragrância combina notas florais e frutadas que se misturam com um fundo amadeirado suave, criando um perfume envolvente, sofisticado e atemporal.
+
+        </p>
+        <p>R$ 209,90 - 100ml</p>
+        <button onclick="abrirNotas(this)">Mais Informações</button>
+      </div>
+      <div class="imagem-perfume">
+        <img src="Imagem 2.jpg" alt="Notas e Essências Malko Le Parfum">
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="descricao">
+        <h2>JH Grid Essence</h2>
+        <p>
+          JH Essence é uma fragrância criada para quem transmite presença e confiança em cada detalhe. Inspirado na elegância natural e na força interior, seu aroma equilibra intensidade e suavidade, resultando em um perfume marcante, moderno e sofisticado.
+
+        </p>
+        <p>R$ 199,90 - 100ml
+
+</p>
+        <button onclick="abrirNovaColecao(this)">Mais Informações</button>
+      </div>
+      <div class="imagem-perfume">
+        <img src="Imagem do WhatsApp de 2025-10-23 à(s) 10.35.50_f9191f60.jpg" alt="Nova Coleção Malko Le Parfum">
+      </div>
+    </section>
+  </main>
+
+
+  <footer>
+    <div class="redes">
+      <h3>Siga a empresa nas redes</h3>
+      <div class="icones-redes">
+        <div class="icone" data-info="@malkoleparfum">
+          <i class="fab fa-instagram"></i>
+        </div>
+        <div class="icone" data-info="facebook.com/malkoleparfum">
+          <i class="fab fa-facebook-f"></i>
+        </div>
+        <div class="icone" data-info="youtube.com/malkoleparfum">
+          <i class="fab fa-youtube"></i>
+        </div>
+      </div>
+      <p class="info-hover"></p>
+    </div>
+
+    <div class="pagamento">
+      <h3>Pagamento</h3>
+      <div class="bandeiras">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Visa.svg" alt="Visa">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" alt="Mastercard">
+        <img src="Elo_logo.png" alt="Elo">
+        <img src="Logo—pix_powered_by_Banco_Central_(Brazil,_2020).svg" alt="Pix">
+      </div>
+      <p>Até 10x sem juros no cartão. Confira as regras.</p>
+    </div>
+  </footer>
+
+
+  <script>
+    function abrirInformacoes(botao) {
+      animarBotao(botao);
+      window.open("aba2.html", "_blank"); 
+    }
+
+    function abrirNotas(botao) {
+      animarBotao(botao);
+      window.open("aba3.html", "_blank"); 
+    }
+
+    function abrirNovaColecao(botao) {
+      animarBotao(botao);
+      window.open("aba4.html", "_blank");
+    }
+
+    function animarBotao(botao) {
+      botao.classList.add("animar");
+      setTimeout(() => botao.classList.remove("animar"), 400);
+    }
+
+
+    const icones = document.querySelectorAll('.icone');
+    const info = document.querySelector('.info-hover');
+    icones.forEach(icon => {
+      icon.addEventListener('mouseenter', () => {
+        info.textContent = icon.getAttribute('data-info');
+      });
+      icon.addEventListener('mouseleave', () => {
+        info.textContent = '';
+      });
+    });
+  </script>
+</body>
+</html>

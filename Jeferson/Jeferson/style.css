@@ -1,0 +1,170 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f8f8;
+  color: #000;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #001f3f;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 7px;
+  position: relative;
+}
+
+header h1 {
+  font-size: 2.2em;
+  font-family: 'Brush Script MT, Brush Script Std, cursive';
+  letter-spacing: 4px;
+}
+
+nav {
+  position: absolute;
+  right: 50px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #cccccc;
+}
+
+.section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.descricao {
+  width: 45%;
+  min-width: 280px;
+}
+
+.imagem-perfume {
+  width: 45%;
+  min-width: 280px;
+  text-align: right;
+}
+
+.imagem-perfume img {
+  width: 100%;
+  max-width: 450px;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 3px solid #001f3f;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+
+button {
+  background-color: #001f3f;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  margin-top: 15px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+  
+}
+
+button:hover {
+  background-color: #335b9e;
+  transform: scale(1.05);
+}
+
+button.animar {
+  animation: pulo 0.4s ease;
+  background-color: #335b9e;
+}
+
+@keyframes pulo {
+  0% { transform: translateY(0); }
+  30% { transform: translateY(-10px); }
+  60% { transform: translateY(5px); }
+  100% { transform: translateY(0); }
+}
+
+footer {
+  background-color: #001f3f;
+  color: white;
+  text-align: center;
+  padding: 5px 5px;
+  font-size: 0.9em;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+}
+
+footer h3 {
+  font-size: 1em;
+  margin-bottom: 10px;
+}
+
+.icones-redes {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.icone {
+  width: 45px;
+  height: 45px;
+  background-color: #f1f1f1;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #5a3b1e;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.icone:hover {
+  background-color: #d8cfc2;
+  transform: scale(1.1);
+}
+
+.info-hover {
+  margin-top: 10px;
+  font-size: 0.9em;
+  color: #ddd;
+  height: 15px;
+}
+
+
+.bandeiras {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 5px;
+}
+
+.bandeiras img {
+  height: 25px;
+}
+
+.pagamento p {
+  margin: 0;
+  font-size: 0.85em;
+}

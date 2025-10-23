@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Eloire Flex Box- Malko Le Parfum</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background-color: #1a3c6e;
+      color: #fff;
+      padding: 20px 10px;
+    }
+
+    header h1 {
+      margin: 0 0 10px 0;
+      font-size: 28px;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    main {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .section {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      align-items: flex-start;
+    }
+
+    .descricao {
+      flex: 1 1 400px;
+      min-width: 300px;
+    }
+
+    .descricao h2 {
+      color: #1a3c6e;
+      margin-bottom: 10px;
+    }
+
+    .descricao p, .descricao ul {
+      margin-bottom: 10px;
+    }
+
+    .imagem-perfume {
+      flex: 1 1 300px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .imagem-perfume img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    ul li {
+      margin-bottom: 5px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Malko Le Parfum - Eloire</h1>
+    <nav>
+      <a href="index.html">Voltar</a>
+      <a href="#">Login</a>
+      <a href="#">Meus Pedidos</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="descricao">
+        <h2>Eloire</h2>
+        <p>
+        Como caracteristicas das fragrâncias Malko Le Parfum, Eloire desperta longas emoções e experiências.
+    
+        </p>
+        <ul>
+          <li>Notas de saída: pera, cassis.</li>
+          <li>Notas de coração: jasmim, rosa, lírio.</li>
+          <li>Notas de fundo: patchouli, baunilha, almíscar</li>
+        </ul>
+        <p>Nas notas de saída, destacam-se a pera e o cassis, que trazem um toque leve e adocicado. No coração da fragrância, flores como o jasmim, a rosa e o lírio conferem feminilidade e elegância. Já nas notas de fundo, o patchouli, a baunilha e o almíscar acrescentam calor, profundidade e fixação prolongada.</p>
+      </div>
+      <div class="imagem-perfume">
+        <img src="Imagem 2.jpg" alt="Blue Scent">
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="descricao">
+        <h2>Mais Detalhes Sobre a fragrância:</h2>
+        <p>
+          O frasco transparente com detalhes dourados reflete o brilho e a personalidade marcante da fragrância, transmitindo luxo e sutileza ao mesmo tempo. Eloire é ideal para momentos especiais, noites elegantes ou quando se deseja destacar a própria essência com charme e confiança.
+
+        </p>
+        <p>Família olfativa: Floral Frutal Amadeirada
+</p>
+        <p>Fixação: Alta</p>
+        <p>ndicação: Ocasiões especiais e uso noturno
+</p>
+        <h2>Valor:</h2>
+        <p>R$ 209,90 - 100ml</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
